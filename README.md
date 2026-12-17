@@ -1,34 +1,26 @@
-<p align="center">
+<div align="center">
 
-![ksh0123](https://github.com/ksh0123/ksh0123/assets/122417190/139e99b3-5955-48d7-8f3f-a599307ea49a)
+<img src="https://github.com/ksh0123/ksh0123/assets/122417190/139e99b3-5955-48d7-8f3f-a599307ea49a" width="100%" alt="banner" />
 
+<br/>
 
-### _Tech Stack_
-[![My Skills](https://skillicons.dev/icons?i=react,typescript,nodejs,express,mysql,solidity)](https://skillicons.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&lines=Frontend+Developer;Web3+%2F+Blockchain+Builder;AI-Native+Builder)](https://git.io/typing-svg)
 
+</div>
 
-#
+### Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=react,typescript,nextjs,nodejs,express,mysql,solidity)](https://skillicons.dev)
 
-### _Studying..._
-[![My Skills](https://skillicons.dev/icons?i=rust,nextjs,python,aws,docker)](https://skillicons.dev)
-<br>
-#
+### Currently exploring
+[![My Skills](https://skillicons.dev/icons?i=rust,python,aws,docker)](https://skillicons.dev)
 
-<!--
-**ksh0123/ksh0123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://github-readme-stats.vercel.app/api?username=ksh0123&show_icons=true&count_private=true&theme=tokyonight&hide_border=true#gh-dark-mode-only" width="48%" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=ksh0123&show_icons=true&count_private=true&theme=default&hide_border=true#gh-light-mode-only" width="48%" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ksh0123&theme=tokyonight&hide_border=true#gh-dark-mode-only" width="48%" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ksh0123&theme=default&hide_border=true#gh-light-mode-only" width="48%" alt="GitHub Streak" />
 
-
-
-
+</div>
